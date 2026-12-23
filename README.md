@@ -23,7 +23,7 @@ The repository *is* the skill: `SKILL.md` at the root, code under `skillpack/`, 
 `scripts/`. Link or copy it into any agent's skill directory.
 
 ```bash
-# pi / Codex / Claude Code user-level skills
+# pi / Codex user-level skills
 ln -s "$PWD" ~/.agents/skills/workbuddy-skill-pack
 
 # plain CLI usage, no skill installation required
@@ -144,4 +144,4 @@ Release steps: bump `VERSION`, set the same `version:` in `SKILL.md`, add a `## 
 
 ## License
 
-MIT — see `LICENSE`.
+MITNC-1.0 — see `LICENSE`.

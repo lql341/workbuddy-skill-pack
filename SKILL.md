@@ -4,7 +4,7 @@ description: Package and validate any agent skill directory into a WorkBuddy/Ski
 slug: workbuddy-skill-pack
 version: 0.2.0
 summary: 把任意技能目录打包成 WorkBuddy 可导入的 zip，并校验层级/frontmatter/大小规则。
-license: MIT
+license: LicenseRef-MITNC-1.0
 display_name: WorkBuddy 技能打包器
 display_name_en: WorkBuddy Skill Packager
 description_zh: 把任意技能目录打包成符合 WorkBuddy/SkillHub 导入规范的 zip，并校验目录层级、SKILL.md frontmatter、包大小和元数据文件。

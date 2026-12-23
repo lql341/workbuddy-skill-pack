@@ -21,7 +21,7 @@ result: OK
 agent 的技能目录即可。
 
 ```bash
-# pi / Codex / Claude Code 用户级技能目录
+# pi / Codex 用户级技能目录
 ln -s "$PWD" ~/.agents/skills/workbuddy-skill-pack
 
 # 只当命令行工具用，无需安装技能
@@ -135,4 +135,4 @@ CI 跑同样四条（`.github/workflows/validate.yml`）；`main` 上校验通�
 
 ## 许可证
 
-MIT，见 `LICENSE`。
+MITNC-1.0，见 `LICENSE`。
